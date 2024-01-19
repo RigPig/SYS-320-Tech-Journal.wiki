@@ -11,4 +11,12 @@ Deliverable-1: Screenshot for successful key generation
 Now I will add my generated key to the ssh-agent.
 ![image](https://github.com/RigPig/SYS-320-Tech-Journal/assets/90580134/3bef1406-d652-4f86-860a-d93ffcb5823e)
 
-Now I will add my SSH key to my GitHub account.
+Now I will add my SSH key to my GitHub account and install Git on my xubuntu system.
+
+- I simply went into the "Add a new SSH key" in my GitHub account settings and copied the SSH key I made on my xubuntu system. 
+- I installed Git with "apt-get install git"
+- I cloned my repository on my xubuntu VM
+- I created a file to transfer to my Git directory
+![image](https://github.com/RigPig/SYS-320-Tech-Journal/assets/90580134/cfc121ff-b288-4d35-a0ec-7c02b888f91c)
+
+
