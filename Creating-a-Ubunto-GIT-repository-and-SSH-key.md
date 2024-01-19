@@ -19,4 +19,7 @@ Now I will add my SSH key to my GitHub account and install Git on my xubuntu sys
 - I created a file to transfer to my Git directory
 ![image](https://github.com/RigPig/SYS-320-Tech-Journal/assets/90580134/cfc121ff-b288-4d35-a0ec-7c02b888f91c)
 
+Deliverable-2: Screenshot of your file uploaded to GitHub
+![image](https://github.com/RigPig/SYS-320-Tech-Journal/assets/90580134/09bea119-ed36-4a4c-8efc-9ffd38070af7)
+
 
