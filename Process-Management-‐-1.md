@@ -4,6 +4,7 @@ Deliverables: Take screenshot for every command running and returning the result
 
 1) Write a PowerShell script that lists every process for which ProcessName starts with 'C'.
 
+
 2) Write a PowerShell script that lists every process for which the path does not include the string "system32"
 
 3) Write a PowerShell script that lists every stopped service, orders it alphabetically, and saves it to a csv file
